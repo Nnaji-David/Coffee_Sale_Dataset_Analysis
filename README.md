@@ -1,5 +1,5 @@
 
-# 🍵 Coffee Shop Sales Analysis 
+# 🍵 Coffee_Sale_Dataset_Analysis 
 
 An end-to-end Coffee Shop Sales Analysis project using Power Query for data cleaning and transformation, and Power BI for data analysis and interactive dashboard development. Exploring sales trends across products, store locations, and time.
 
@@ -69,11 +69,10 @@ As a result, management faces challenges in answering critical business question
 4. **Resource Allocation:** How can staffing, inventory management, and promotional activities be strategically allocated based on sales patterns and business performance?
 
 This project addresses these challenges by transforming raw point-of-sale transaction data into structured, reliable, and actionable business insights through Power BI. The resulting interactive dashboard provides management with a consolidated view of sales performance to support data-driven decision-making and improve operational planning.
+
 ---
 
 ## 🎯 Project Objectives
-
-### Project Objectives
 
 This project aims to transform raw coffee shop transaction data into meaningful business insights using Microsoft Power BI. The specific objectives are to:
 
@@ -88,6 +87,7 @@ d. **Time-Based Analysis:** Identify sales patterns across months, days of the w
 e. **Dashboard Development:** Build an interactive Power BI dashboard that allows stakeholders to filter, explore, and analyse sales performance.
 
 f. **Business Recommendations:** Translate analytical findings into practical, evidence-based recommendations to support decision-making, resource allocation, and operational improvements.
+
 ---
 
 ## 🔍 Project Scope
@@ -135,31 +135,33 @@ Drinking Chocolate, Flavours, Loose Tea, Packaged Chocolate and Tea.
 
 ## 📂 Data Source
 
-The data is a transactional sales extract sourced from the link provided
-by the organization. Each row is one sale line, identified by a unique
-transaction ID, with its date, time, quantity, store, product and unit
-price. The raw sheet was Connected to Power Bi; all cleaning and some
-calculations was carried out in Power Query environment, while other
-calculations was carried in table view of the power Bi interface with
-the aid of DAX. The cleaned data was renamed sales_data while the excel
-sheet "transactions" contains the raw data.
+## 4. Data Source and Understanding
+
+The dataset used for this project is a transactional sales extract obtained from the source link provided by the organization. Each row represents an individual sales transaction, identified by a unique transaction ID and containing relevant information such as transaction date, transaction time, quantity sold, store location, product details, and unit price.
+
+The original Excel workbook contains a worksheet named **Transactions**, which holds the raw, unprocessed transaction records. This data was imported into Microsoft Power BI, where the data preparation and transformation processes were carried out.
+
+Data cleaning, validation, and some calculated columns were performed using the **Power Query Editor**, while additional calculations, calculated columns, and analytical measures were developed using **Data Analysis Expressions (DAX)** within the Power BI interface.
+
+Following the preparation process, the cleaned and transformed dataset was renamed **sales_dataset** in Power BI, while the original Excel worksheet, **Transactions**, was retained as the source of the raw data.
+
+This section establishes the dataset's origin, structure, and preparation environment, providing transparency into the data workflow and making the analytical process easier for readers, stakeholders, and potential recruiters to understand and evaluate.
 
 ## 🧹 Data Preparation, Cleaning and Validation
 
 ### 🧐 7.1 Data Profiling
 
-To ensure the accuracy and reliability of the data set for analysis, I
-profiled the sales_data table using profiling tools which includes;
+## 5. Data Profiling and Quality Assessment
 
-- Column Quality: it checks for each column in the dataset the validity of
-the inputs in the cells, the presence or absence of error input in such
-columns and if there are any blanks in the columns, and there was no error input, invalid input and empty cells in the columns.
+To ensure the accuracy, completeness, and reliability of the dataset before analysis, I performed data profiling on the **sales_dataset** table using the data profiling tools available in the Power Query Editor. The assessment involved three key components:
 
-- Column Profile: This shows the column statistics and the value
-distribution for each column.
+- **Column Quality:** This tool was used to assess the validity and completeness of each column by identifying valid values, errors, and empty cells. The profiling results confirmed that all columns contained valid data, with no errors, invalid entries, or empty cells detected.
 
-- Column Distribution: It shows the number of unique and distinct values
-in a column.
+- **Column Profile:** This provided detailed statistical information about each column, including summary statistics and value distributions. It helped in understanding the characteristics and overall composition of the data.
+
+- **Column Distribution:** This was used to examine the distribution of values across each column by identifying the number of unique and distinct values. This provided insights into the variety and frequency of values within the dataset.
+
+The profiling results indicated that the dataset was complete and contained no detected errors or empty cells. This assessment provided confidence in the quality of the data and established a reliable foundation for subsequent data transformation, KPI development, and analysis in Power BI.
 
 ### 🧹 Cleaning steps
 
