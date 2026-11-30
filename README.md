@@ -1,3 +1,4 @@
+![cover page](https://github.com/Nnaji-David/Coffee_Sale_Dataset_Analysis/blob/main/Coffee_Sale_Dataset_Transaction/Images/Coffee%20cover%20image.png)
 
 # 🍵 Coffee_Sale_Dataset_Analysis 
 
@@ -272,7 +273,7 @@ visit.
 branded items (\$1,942 versus \$5,457--\$6,208). Astoria leads in tea
 and drinking chocolate, and Lower Manhattan leads in bakery and flavors.
 
-![image 1](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%201.PNG)
+![image 1](https://github.com/Nnaji-David/Coffee_Sale_Dataset_Analysis/blob/main/Coffee_Sale_Dataset_Transaction/Images/Revenue%20by%20StoreLocation.png)
 
 **IMAGE 1: Analysis of coffee shop store locations performance.**
 
@@ -298,7 +299,7 @@ of the week and hour of the day.
 Sales are very evenly distributed across the week. Monday is the
 strongest day and Saturday the weakest, a difference of only about 4.9%.
 
-![image 2](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%202.PNG)
+![image 2](https://github.com/Nnaji-David/Coffee_Sale_Dataset_Analysis/blob/main/Coffee_Sale_Dataset_Transaction/Images/Revenue%20by%20WeekDayName.png)
 
 **IMAGE 2: Analysis of weekday performance**
 
@@ -321,7 +322,7 @@ Revenue then halves at 11 AM and stays flat at about \$40,000--\$42,000
 per hour through to 5 PM, before tapering off in the evening. The 8 PM
 hour contributes just 0.42% of revenue.
 
-![image 3](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%203.PNG) 
+![image 3](https://github.com/Nnaji-David/Coffee_Sale_Dataset_Analysis/blob/main/Coffee_Sale_Dataset_Transaction/Images/Total%20Unit%20Sold%20by%20Hour.png) 
 
 **IMAGE 3: Analysis of performance of hours of the day**
 
@@ -345,7 +346,7 @@ Coffee and tea together generate 66.7% of revenue. Adding bakery and
 drinking chocolate brings the four core categories to 88.9%. The
 remaining five categories contribute 11.1% combined.
 
-![image 4](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%204.PNG) 
+![image 4](https://github.com/Nnaji-David/Coffee_Sale_Dataset_Analysis/blob/main/Coffee_Sale_Dataset_Transaction/Images/Revenue%20by%20Product%20Category.png) 
 
 **IMAGE 4: Analysis of product category performance.**
 
@@ -384,7 +385,7 @@ February (\$2,719) was slightly above January (\$2,635). The growth is
 broad-based: all three stores grew in each month from March to June, and
 Hell's Kitchen led in every month.
 
-![image 5](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%205.PNG)
+![image 5](https://github.com/Nnaji-David/Coffee_Sale_Dataset_Analysis/blob/main/Coffee_Sale_Dataset_Transaction/Images/Revenue%20by%20MonthName.png)
 
 **IMAGE 5: Analysis of monthly performance.**
 
@@ -407,7 +408,7 @@ column).
 
 - Branding: a header banner, with a consistent color scheme.
 
-![image 6](https://github.com/ojigwejoyonyii/Power_BI_Coffee_Shop_Sales_Analysis/blob/main/Images/image%206.PNG)
+![image 6](https://github.com/Nnaji-David/Coffee_Sale_Dataset_Analysis/blob/main/Coffee_Sale_Dataset_Transaction/Images/Coffee_Sales_Data_Dashboard.png)
 
 **IMAGE 6: Coffee shop sales performance dashboard.**
 
@@ -595,7 +596,4 @@ Cleaned_Sales_Dataset (15 columns)
 | ProductType | Text | Sub-group within a category (29 types) | Original (`product_type`) |
 | ProductDetail | Text | Product name including size, for example Latte Rg | Original (`product_detail`) |
 
-**Size abbreviations in ProductDetail:**
-- Sm = Small
-- Rg = Regular
-- Lg = Large
+
