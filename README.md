@@ -4,8 +4,6 @@
 An end-to-end Coffee Shop Sales Analysis project using Power Query for data cleaning and transformation, and Power BI for data analysis and interactive dashboard development. Exploring sales trends across products, store locations, and time.
 
 
-**Data period: 1 January -- 30 June 2023**
-
 **Tool: Power BI and Power Query**
 
 
@@ -46,90 +44,73 @@ An end-to-end Coffee Shop Sales Analysis project using Power Query for data clea
 
 ## 📝 Project Overview
 
-This project analyses point-of-sale transaction data from a coffee shop
-business operating three store locations: Astoria, Hell's Kitchen and
-Lower Manhattan. The dataset covers 149,116 transactions recorded over
-the six months from January to June 2023, generating total revenue of
-\$698,812 from 214,470 units sold.
+This project focuses on analysing point-of-sale (POS) transaction data from a coffee shop business operating across three store locations: Astoria, Hell's Kitchen, and Lower Manhattan. The dataset comprises 149,116 transactions recorded over a six-month period, from January to June 2023, generating a total revenue of $698,812 from 214,470 units sold.
 
-The raw transaction records were cleaned and validated in Power Query
-environment, enriched with calculated columns (DayName, Month,
-MonthName, Hour and Revenue), summarized with Charts and cards, and
-presented in an interactive dashboard. The analysis examines how revenue
-varies by store location, product category, month, day of the week and
-hour of the day.
+The raw transaction data was cleaned, transformed, and validated using Power Query in Power BI to ensure data accuracy and consistency. Additional calculated columns, including DayName, Month, MonthName, Hour, and Revenue, were created to support the analysis. The prepared data was then used to develop interactive visualisations, charts, and KPI cards within a Power BI dashboard.
+
+The analysis explores revenue performance across different dimensions, including store locations, product categories, months, days of the week, and hours of the day. The resulting interactive dashboard provides a consolidated view of sales performance, enabling users to identify trends, compare performance across business dimensions, and gain insights into the coffee shop's overall revenue performance.
 
 ---
 
 ## ❓ Business Problem
 
-The business records every sale but had no consolidated view of how its
-stores, products and trading periods contribute to revenue. Without this
-view, management cannot answer questions such as:
+The coffee shop business maintains records of its daily sales transactions across three store locations. However, it lacks a consolidated view of how individual stores, product categories, and trading periods contribute to overall revenue performance.
 
-1. Which store locations and products drive the most revenue, and which are
-underperforming?
+The absence of a centralized and interactive reporting system makes it difficult for management to evaluate sales performance, identify revenue trends, recognize underperforming areas, and make informed operational decisions.
 
-2. When are customers buying: which months, weekdays and hours are busiest
-and quietest?
+As a result, management faces challenges in answering critical business questions, including:
 
-3. Is revenue growing, and is growth consistent across all stores?
+1. **Store and Product Performance:** Which store locations and product categories generate the highest revenue, and which contribute the least?
 
-4. Where should staffing, stock and promotional effort be concentrated?
+2. **Sales Trends and Customer Behaviour:** During which months, days of the week, and hours of the day are sales activities highest and lowest?
 
-This project converts raw transaction records into structured, reliable
-business insight that supports those decisions.
+3. **Revenue Performance:** How does revenue change over time, and are sales trends consistent across all store locations?
 
+4. **Resource Allocation:** How can staffing, inventory management, and promotional activities be strategically allocated based on sales patterns and business performance?
+
+This project addresses these challenges by transforming raw point-of-sale transaction data into structured, reliable, and actionable business insights through Power BI. The resulting interactive dashboard provides management with a consolidated view of sales performance to support data-driven decision-making and improve operational planning.
 ---
 
 ## 🎯 Project Objectives
 
-This project aims to achieve the following;
+### Project Objectives
 
-a. Prepare a clean, validated dataset from the raw transaction records.
+This project aims to transform raw coffee shop transaction data into meaningful business insights using Microsoft Power BI. The specific objectives are to:
 
-b. Define and calculate the key performance indicators (KPIs) that describe
-overall sales performance.
+a. **Data Preparation:** Clean, transform, and validate raw transaction records using Power Query to ensure data accuracy and consistency.
 
-c. Compare revenue across store locations and product categories.
+b. **KPI Development:** Define and calculate relevant Key Performance Indicators (KPIs) to evaluate overall sales performance.
 
-d. Identify sales patterns across months, days of the week and hours of the
-day.
+c. **Revenue Analysis:** Compare revenue performance across store locations and product categories to identify top-performing and underperforming areas.
 
-e. Build an interactive dashboard that lets stakeholders filter and explore
-the results.
+d. **Time-Based Analysis:** Identify sales patterns across months, days of the week, and hours of the day to determine peak and low sales periods.
 
-f. Translate the findings into practical, evidence-based recommendations.
+e. **Dashboard Development:** Build an interactive Power BI dashboard that allows stakeholders to filter, explore, and analyse sales performance.
 
+f. **Business Recommendations:** Translate analytical findings into practical, evidence-based recommendations to support decision-making, resource allocation, and operational improvements.
 ---
 
 ## 🔍 Project Scope
 
-**In scope**
+This section defines the boundaries of the project by outlining the areas covered by the analysis and the limitations of the available dataset. It establishes what the Power BI dashboard is designed to analyse, the business questions it can address, and the areas that cannot be explored due to data limitations.
 
-- All 149,116 transactions in the dataset, from 1 January to 30 June 2023.
+**In Scope**
 
-- All three store locations, nine product categories and 29 product types.
+The project covers the following areas:
 
-- Revenue-focused descriptive analysis by location, product, month,
-weekday and hour.
+- Analysis of all 149,116 point-of-sale transactions recorded between 1 January and 30 June 2023.
+- Coverage of all three store locations, nine product categories, and 29 product types.
+- Revenue-focused descriptive analysis across store locations, product categories, months, days of the week, and hours of the day.
+- Data cleaning, validation, KPI calculation, visual analysis, and interactive dashboard development using Microsoft Power BI.
 
-- Data cleaning, validation, KPI calculation, chart analysis and dashboard
-development in Power Bi.
+**Out of Scope**
 
-**Out of scope**
+The following areas are excluded from the project due to data limitations or the defined analytical boundaries:
 
-- Profitability analysis (the dataset contains no cost or margin data).
-
-- Customer-level analysis such as segmentation or retention (there is no
-customer identifier).
-
-- Individual salesperson or staff performance (there is no employee
-field).
-
-- Forecasting, year-on-year comparison, or any period outside
-January--June 2023.
-
+- **Profitability Analysis:** Profit margins and profitability are not examined because the dataset does not contain cost or margin information.
+- **Customer-Level Analysis:** Customer segmentation, purchasing behaviour, and retention analysis are excluded because no customer identification field is available.
+- **Staff Performance Analysis:** Individual salesperson or employee performance is not assessed because the dataset contains no employee-related information.
+- **Sales Forecasting and Extended Period Analysis:** Predictive forecasting, year-on-year comparisons, and analysis of periods outside January–June 2023 are not included.
 ---
 
 ## 👁 Dataset Overview
